@@ -1,6 +1,6 @@
-# RAG Application PDF-Genie
+# RAG Application PDF Genie
 
-**PDF-Genie** is a local Retrieval-Augmented Generation (RAG) application that helps you actually use your PDF documents instead of manually searching through them.
+**PDF Genie** is a local Retrieval-Augmented Generation (RAG) application that helps you actually use your PDF documents instead of manually searching through them.
 
 Instead of endless scrolling or guessing keywords, you can upload PDFs and ask questions in plain language. PDF-Genie finds the most relevant parts of your documents and generates clear answers based only on their content.
 
